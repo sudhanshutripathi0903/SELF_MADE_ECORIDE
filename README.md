@@ -5,7 +5,7 @@
 A modern carpooling web app that connects drivers with passengers travelling the same route — safer, cheaper, and greener than solo commuting.
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
+
 ![Made with](https://img.shields.io/badge/made%20with-HTML%20%7C%20CSS%20%7C%20JS-teal)
 
 ---
